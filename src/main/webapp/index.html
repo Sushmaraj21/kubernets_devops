@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowBeauty</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #ff4d6d;
+      color: white;
+    }
+
+    header h1 {
+      font-weight: 600;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    .hero {
+      height: 90vh;
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 50px;
+    }
+
+    .hero p {
+      margin: 20px 0;
+      font-size: 18px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: #ff4d6d;
+      border: none;
+      color: white;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    .products {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .products h2 {
+      margin-bottom: 30px;
+      font-size: 32px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .card h3 {
+      margin: 15px 0 10px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background: #ff4d6d;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>GlowBeauty</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Enhance Your Natural Beauty</h2>
+    <p>Discover premium cosmetics for a radiant you</p>
+    <button class="btn">Shop Now</button>
+  </div>
+</section>
+
+<section class="products">
+  <h2>Our Products</h2>
+  <div class="product-grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad">
+      <h3>Lipstick</h3>
+      <p>Long-lasting vibrant colors</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348">
+      <h3>Foundation</h3>
+      <p>Flawless skin coverage</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600180758890-6e1e9b77e9a6">
+      <h3>Perfume</h3>
+      <p>Luxury fragrances</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 GlowBeauty. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
